@@ -37,3 +37,14 @@ This stage has no OpenAPI or static-generation command because it has no API or 
 ## Try it
 
 Open `/`, follow the Activity link without a document reload, filter the activity list to deployments, toggle the color theme, and visit an unknown route to see the themed fallback.
+
+# WebMCP experiment
+
+The Activity page loads on demand and exposes its search as a typed component
+tool and as a form the user reviews before submitting. Both use the same activity
+filter. This worktree uses a locally packed Askr preview. Enable WebMCP for
+testing in Chromium, then open `/webmcp/activity` and inspect the two tools in DevTools.
+
+`playwright/webmcp.spec.ts` exercises discovery, review, cancellation, and teardown.
+Chromium 160 and later also run the readiness assertion while the Activity module
+is held back. The agent-interface test invokes the tool through Chrome DevTools.

@@ -2,4 +2,7 @@ import { createSPA } from "@askrjs/askr/boot";
 import { pageRegistry } from "./application/routes.js";
 import "./styles.css";
 
-await createSPA({ root: "#app", registry: pageRegistry });
+const registry = /^\/webmcp(?:\/|$)/.test(location.pathname)
+  ? (await import("./application/webmcp-routes.js")).webMcpRegistry
+  : pageRegistry;
+await createSPA({ root: "#app", registry });
