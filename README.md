@@ -1,5 +1,7 @@
 # Askr examples
 
+> **Archived.** Development has moved to [askrjs/askr/examples](https://github.com/askrjs/askr/tree/main/examples). Please open [issues](https://github.com/askrjs/askr/issues) and [pull requests](https://github.com/askrjs/askr/pulls) there.
+
 These independently runnable applications form one progressive Northstar operations workspace. Start with the client-rendered app, add SSR without rewriting it, then add the authenticated full-stack API, schema, action, and data platform.
 
 ## Primary journey
